@@ -1,0 +1,13 @@
+# Python environment (everyone installs their own)
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Data: large files from the WBS case study, not shared publicly
+data/
+
+# Local backups
+_backup_*/
+
+# Mac system files
+.DS_Store
