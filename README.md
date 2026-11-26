@@ -6,6 +6,10 @@
 
 Eniac is an online retailer of Apple products and accessories. It discounts almost everything, all the time. Management wants to know whether that strategy brings in more revenue or just gives away margin.
 
+![Deep discounts don't sell more, they just sell cheaper](images/discount_vs_revenue.png)
+
+*Each bubble is one month. The biggest months ran normal discounts, while the deepest-discount months brought in the least per unit sold. January 2018 sold the same volume as January 2017 with 4 points less discount, and earned €85 more per unit.*
+
 ## The data
 
 Sales data from January 2017 to March 2018, from a case study in the WBS Coding School Data Analytics bootcamp. Four tables:
@@ -43,6 +47,7 @@ The raw data wasn't usable as-is. The main issues:
 - **Discounting is the default, not a campaign.** 96% of sales lines were sold below list price, and 97.7% of products were discounted at least once.
 - **The real discount is smaller than it looks.** The simple average discount is about 21%. Weighted by product value, Eniac gives away **14.4%** of list value, because the deepest discounts sit on cheap accessories.
 - **Deeper discounts don't bring bigger sales.** The months with the deepest discounts (January and July 2017, about 25.5%) had the lowest revenue per unit sold. The two biggest months, November and December 2017, ran normal discount levels.
+- **Less discount, same volume.** January 2018 sold as many units as January 2017 (7,288 vs. 7,176) with about 4 points less discount, and earned €85 more per unit.
 - **Black Friday is about demand, not depth.** November 2017 brought in €2.85M, and 24 November alone €708K. Yet Black Friday week was only about 4 percentage points deeper than the rest of November.
 
 ## Next steps
