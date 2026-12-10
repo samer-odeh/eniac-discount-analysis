@@ -11,3 +11,8 @@ _backup_*/
 
 # Mac system files
 .DS_Store
+
+Statistics.ipynb
+notebooks/analysis.ipynb
+notebooks/data_quality.ipynb
+notebooks/initial_exploration.ipynb
